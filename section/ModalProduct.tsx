@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import Portal from "@/components/templates/BirkBoston/section/Protal"; // 👈 ton Portal existant
+import Portal from "./Protal";
 
 type ProductModalProps = {
     open: boolean;

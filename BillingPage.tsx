@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useRef, ReactNode } from 'react';
 import gsap from 'gsap';
 import { default_colors } from './index';
-import NavigationBar from '@/components/ui/NavigationBar';
+// import NavigationBar from '@/components/ui/NavigationBar';
 import TrustSection, { type TrustReview } from '@/components/home/TrustSection';
 import VideoReels from '@/components/home/VideoReels';
 import GlobalFooter from './layout/GlobalFooter';
@@ -107,14 +107,8 @@ export default function BirkBostonProductPage({
             ref={ref}
             className="min-h-screen bg-white"
         >
-            <NavigationBar
-                logoUrl={logoUrl}
-                homeHref={`/${locale}/${shop.slug}`}
-                links={navLinks}
-                cartItemCount={cartItemCount}
-                onCartClick={() => { }}
-            />
-
+            {/* NavigationBar manquant */}
+            <div className="border border-dashed border-gray-400 text-gray-500 text-center p-4 mb-4">NavigationBar manquant</div>
             <main
                 className="max-w-3xl mx-auto px-4 sm:px-8"
                 style={{

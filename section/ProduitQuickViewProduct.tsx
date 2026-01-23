@@ -1,7 +1,8 @@
 'use client';
 
 import { useMemo } from "react";
-import ProductShowcase, { VariantImage } from "@/components/home/ProductShowcase";
+// import ProductShowcase, { VariantImage } from "@/components/home/ProductShowcase";
+type VariantImage = any;
 
 export default function ProductQuickViewShowcase({ product }: { product: any }) {
   // Normalisation des images → variants
@@ -55,32 +56,12 @@ export default function ProductQuickViewShowcase({ product }: { product: any }) 
     return { variants, safeMain };
   }, [product]);
 
+  // Remplacer ProductShowcase par un placeholder pour éviter l'erreur de build
   return (
-    <div className="p-4">
-      <ProductShowcase
-        title={product?.name ?? ""}
-        description={"voir fiche produit pour description complète"}
-        reviewCount={product?.review_count ?? 0}
-        stars={product?.stars ?? 0}
-        basePrice={product?.price ?? 0}
-        oldPrice={product?.old_price ?? undefined}
-        promoBadge={product?.promo_badge ?? undefined}
-        stockLabel={product?.stock_label ?? undefined}
-        mainImageUrl={safeMain}
-        variants={variants}
-        colors={
-          Array.isArray(product?.colors)
-            ? product.colors
-            : (() => { try { return JSON.parse(product?.colors || "[]"); } catch { return []; } })()
-        }
-        sizes={
-          Array.isArray(product?.sizes)
-            ? product.sizes
-            : (() => { try { return JSON.parse(product?.sizes || "[]"); } catch { return []; } })()
-        }
-        bundleOptions={product?.bundles ?? []}
-        defaultBundleId={product?.default_bundle ?? undefined}
-      />
+    <div className="p-4 border border-dashed border-gray-400 text-gray-500 text-center">
+      <div>ProductShowcase manquant</div>
+      <div>Nom du produit : {product?.name ?? ""}</div>
+      <div>Image principale : <img src={safeMain} alt="Produit" style={{maxWidth:200}} /></div>
     </div>
   );
 }

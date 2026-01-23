@@ -6,7 +6,7 @@ import gsap from 'gsap';
 import { motion } from 'framer-motion';
 import NavigationBar from '@/components/ui/NavigationBar';
 import PaymentMethods from '@/components/payment-methods';
-import VideoReels from '@/components/home/VideoReels';
+
 import { default_colors } from './index';
 import { ArrowRight, Check } from 'lucide-react';
 import type { Review } from '@/types/supabase.types';
@@ -26,7 +26,7 @@ import PaymentMethodsSolena from './section/PaymentMethodsSolena';
 import { openCart } from './utils/openCart';
 import ProductQuickViewShowcase from './section/ProduitQuickViewProduct';
 import ProductCard from './section/ProductCard';
-import CartDrawerMount from '@/components/cart/CartDrawerMount';
+
 import { Montserrat } from "next/font/google";
 
 const montserrat = Montserrat({
@@ -668,20 +668,9 @@ export default function BirkBostonHomepage({
         {/* REELS */}
         {reels.length > 0 && (
           <section className="reveal bg-white">
-            <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-10 [&_button]:hidden [&_[role='button']]:hidden">
-              <VideoReels
-                className="bg-white rounded-2xl border border-neutral-100"
-                title="La paire tendance de la saison"
-                items={reels
-                  .map((r: any, i: number) => ({
-                    id: String(r?.id ?? `reel-${i}`),
-                    src: r?.src || r?.href || '',
-                    poster: r?.cover,
-                    title: r?.title ?? undefined,
-                    mutedDefault: true,
-                  }))
-                  .filter((it) => !!it.src)}
-              />
+            <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-10 text-center border border-dashed border-gray-400 text-gray-500">
+              <div>VideoReels manquant</div>
+              <div>Nombre de vidéos : {reels.length}</div>
             </div>
           </section>
         )}
@@ -867,7 +856,7 @@ export default function BirkBostonHomepage({
             </div>
           </div>
         </section>
-        <CartDrawerMount />
+        {/* <CartDrawerMount /> */}
         <GlobalFooter />
       </div>
     </>

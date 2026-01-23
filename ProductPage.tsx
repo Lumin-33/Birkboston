@@ -6,8 +6,9 @@ import { useParams, useRouter } from 'next/navigation';
 import gsap from 'gsap';
 import { default_colors } from './index';
 import NavigationBar from '@/components/ui/NavigationBar';
-import TrustSection, { type TrustReview } from '@/components/home/TrustSection';
-import VideoReels from '@/components/home/VideoReels';
+// import TrustSection, { type TrustReview } from '@/components/home/TrustSection';
+type TrustReview = any;
+
 import GlobalFooter from './layout/GlobalFooter';
 import Carousel from './section/CarouselProduct';
 import ProductCard from './section/ProductCard';
@@ -269,30 +270,19 @@ export default function BirkBostonProductPage({
 
       {reels.length > 0 && (
         <section id="product-video-reels-new" className="reveal bg-white">
-          <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-10 [&_button]:hidden [&_[role='button']]:hidden">
-            <VideoReels
-              className="bg-white rounded-2xl border border-neutral-100"
-              title="La paire tendance de la saison"
-              items={reels
-                .map((r: any, i: number) => ({
-                  id: String(r?.id ?? `reel-${i}`),
-                  src: r?.src || r?.href || '',
-                  poster: r?.cover,
-                  mutedDefault: true,
-                }))
-                .filter((it) => !!it.src)}
-            />
+          <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 py-10 text-center border border-dashed border-gray-400 text-gray-500">
+            <div>VideoReels manquant</div>
+            <div>Nombre de vidéos : {reels.length}</div>
           </div>
         </section>
       )}
 
-      <TrustSection
-        className="mt-16 sm:mt-20"
-        reviews={trustReviews}
-        ratingLabel="Excellent 4,9"
-        title="+ de 2 500 avis"
-        imageClassName="min-h-[24rem] h-[24rem] sm:min-h-[26rem] sm:h-[26rem] md:min-h-[28rem] md:h-[28rem]"
-      />
+      {/* TrustSection manquant */}
+      <div className="mt-16 sm:mt-20 border border-dashed border-gray-400 text-gray-500 text-center p-8">
+        <div>TrustSection manquant</div>
+        <div>Nombre d'avis : {trustReviews?.length ?? 0}</div>
+        <div>Exemple avis : {trustReviews?.[0]?.text ?? 'Aucun avis'}</div>
+      </div>
 
       <GlobalFooter />
     </div>
