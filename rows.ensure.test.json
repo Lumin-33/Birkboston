@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "email": "carolineleboe@gmail.com",
+      "token": "zbxith8Z1WA9BJHuVHoAOrli2NUHYnrS5OUAdZPWbaE=",
+      "amount": 212,
+      "currency": "EUR",
+      "expires_at": "2025-10-18T03:24:33.899362+00:00",
+      "checkupUrl": "https://www.acces-concert.fr/checkup/zbxith8Z1WA9BJHuVHoAOrli2NUHYnrS5OUAdZPWbaE%3D",
+      "amountTxt": "212 EUR"
+    },
+    {
+      "email": "elomartinel@gmail.com",
+      "token": "I4hlW-rt3pwW-6a38QQNKTmUqt4E2yvKIqI5TtAwgjo=",
+      "amount": 157,
+      "currency": "EUR",
+      "expires_at": "2025-10-18T03:24:33.899362+00:00",
+      "checkupUrl": "https://www.acces-concert.fr/checkup/I4hlW-rt3pwW-6a38QQNKTmUqt4E2yvKIqI5TtAwgjo%3D",
+      "amountTxt": "157 EUR"
+    }
+  ],
+  "send": false
+}

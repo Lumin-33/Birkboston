@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/wamp64/www/LUMIN33/lumine-solena/templates/Birkboston/pages/index.tsx"],"sourcesContent":["export default function Home() {\r\n  return (\r\n    <div>\r\n      <h1>Bienvenue sur votre dashboard boutique en ligne !</h1>\r\n      <p>Page d'accueil Next.js générée par le template.</p>\r\n    </div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,qKAAC;;0BACC,qKAAC;0BAAG;;;;;;0BACJ,qKAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
-}

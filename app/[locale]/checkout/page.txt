@@ -1,0 +1,195 @@
+// app/[locale]/checkout/page.tsx
+export const dynamic = 'force-dynamic';
+export const runtime = 'nodejs';
+
+import { notFound } from 'next/navigation';
+import { locales } from '@/i18n/config';
+import MultiStepCheckout from '@/components/checkout/multi-step-checkout';
+import { CheckoutProvider } from '@/components/checkout/checkout-provider';
+import SogecommerceAutoSubmit from '@/components/checkout/SogecommerceAutoSubmit';
+import MollieAutoRedirect from '@/components/checkout/MollieAutoRedirect';
+import { getShopByDomain, getShopBySlug } from '@/lib/shops';
+import { createClient } from '@supabase/supabase-js';
+import type { Database } from '@/types/supabase.types';
+
+type Props = {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+};
+
+export default async function CheckoutPage({ params, searchParams }: Props) {
+  const sp = await searchParams;
+
+  const extract = (key: string) => {
+    const v = sp[key];
+    if (!v) return '';
+    return Array.isArray(v) ? v[0]! : v;
+  };
+
+  // ---- QS
+  const orderId         = extract('order');
+  const amount          = extract('amount');
+  const email           = extract('email');
+  const phone           = extract('phone');
+  const firstName       = extract('firstName');
+  const lastName        = extract('lastName');
+  const address         = extract('address');
+  const zip             = extract('zip');
+  const city            = extract('city');
+  const country         = extract('country');
+  const promo           = extract('promo');
+  const orderTrackingId = extract('orderTrackingId') || `${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}`;
+  const localeParam     = extract('locale') || 'fr';
+
+  // ✅ hints shop
+  const shopSlugParam   = extract('shop');
+  const shopDomainParam = extract('shopDomain');
+
+  const amountInCents = orderId && amount ? Math.round(parseFloat(amount) * 100) : 0;
+
+  // ---- Résolution shop
+  let shop = null as Awaited<ReturnType<typeof getShopByDomain>> | null;
+
+  if (shopSlugParam) {
+    const s = await getShopBySlug(shopSlugParam);
+    if (s) shop = s;
+  }
+  if (!shop && shopDomainParam) {
+    const s = await getShopByDomain(shopDomainParam);
+    if (s) shop = s;
+  }
+  if (!shop) {
+    const siteHost   = (process.env.NEXT_PUBLIC_SITE_URL || '').replace(/^https?:\/\//, '') || 'localhost:3001';
+    const domainGuess = siteHost.includes('localhost') ? 'freshmode.fr' : siteHost;
+    shop = await getShopByDomain(domainGuess);
+  }
+  if (!shop) return notFound();
+
+  // Pour la logique hybride (lead direct)
+  const siteHost   = (process.env.NEXT_PUBLIC_SITE_URL || '').replace(/^https?:\/\//, '') || 'localhost:3001';
+  const isLocal    = siteHost.includes('localhost');
+  const customDomainForLead = isLocal ? shop.slug : shop.custom_domain;
+
+  // ---- Paiement direct
+  if (orderId && amountInCents && email) {
+    const supabase = createClient<Database>(
+      process.env.NEXT_PUBLIC_SUPABASE_URL!,
+      process.env.SUPABASE_SERVICE_ROLE_KEY!
+    );
+
+    // products éventuels en QS
+    const rawProducts = sp.products
+      ? (Array.isArray(sp.products) ? sp.products[0]! : sp.products)
+      : undefined;
+    const products = rawProducts ? JSON.parse(decodeURIComponent(rawProducts)) : null;
+
+    await supabase
+      .from('checkout_leads')
+      .upsert(
+        {
+          email,
+          phone: phone || null,
+          first_name: firstName || null,
+          last_name: lastName || null,
+          address: address || null,
+          zip: zip || '',
+          city,
+          country: country?.toUpperCase() || null,
+          order_id: orderId,
+          amount: amountInCents,
+          shop_id: shop.id,
+          custom_domain: customDomainForLead,     // ✅ HYBRIDE
+          status: 'initiated',
+          products,
+          promo_code: promo || null,
+          shop_domain: shop.custom_domain,
+          locale: localeParam,
+        },
+        { onConflict: 'email,order_id' }
+      );
+
+    const provider = (shop.payment_provider || 'sogecommerce').toLowerCase();
+
+    if (provider === 'mollie') {
+      const res = await fetch(
+        `${process.env.NEXT_PUBLIC_SITE_URL}/api/mollie/create-payment`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          cache: 'no-store',
+          body: JSON.stringify({
+            amount: amountInCents,
+            description: `Commande ${orderId}`,
+            orderId,
+            locale: localeParam,
+            customer: {
+              givenName: firstName,
+              familyName: lastName,
+              email,
+              streetAndNumber: address,
+              postalCode: zip,
+              city,
+              country: country?.toUpperCase(),
+            },
+            shopDomain: shop.custom_domain,
+            promoCode: promo || null,
+            discount: null,
+          }),
+        }
+      ).catch(() => null);
+
+      const data = (await res?.json()) || {};
+      const url: string | undefined = data.url;
+      if (!url) return notFound();
+      return <MollieAutoRedirect url={url} />;
+    }
+
+    // Sogecommerce
+    const res = await fetch(
+      `${process.env.NEXT_PUBLIC_SITE_URL}/api/sogecommerce/create`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        cache: 'no-store',
+        body: JSON.stringify({
+          orderId,
+          orderTrackingId,
+          amount: amountInCents,
+          customer: {
+            email,
+            firstName,
+            lastName,
+            address,
+            zip,
+            city,
+            country: country?.toUpperCase(),
+            locale: localeParam,
+            shopDomain: shop.custom_domain,
+          },
+        }),
+      }
+    ).catch(() => null);
+
+    const { formData } = (await res?.json()) || {};
+    if (!formData) return notFound();
+
+    return (
+      <div className="p-6">
+        <h1 className="mb-4 text-xl font-bold">Paiement sécurisé</h1>
+        <p className="mb-2 text-sm">Redirection vers la page de paiement…</p>
+        <SogecommerceAutoSubmit formData={formData} />
+      </div>
+    );
+  }
+
+  // ---- UI classique multi-étapes
+  return (
+    <CheckoutProvider shopId={shop.id}>
+      <MultiStepCheckout />
+    </CheckoutProvider>
+  );
+}
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}

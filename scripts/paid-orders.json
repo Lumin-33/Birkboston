@@ -1,0 +1,42 @@
+[
+  {
+    "id": "76208d16-aa78-41ae-afe3-ae345d13c978",
+    "email": "herve.oddou@gmail.com",
+    "first_name": "Herve",
+    "last_name": "Oddou",
+    "address": null,
+    "zip": "06200",
+    "city": "Nice",
+    "country": "FRANCE",
+    "created_at": "2025-09-17 19:26:44.925343+00",
+    "order_id": "tm-the-weeknd-mfodhx0g",
+    "status": "initiated",
+    "shop_id": "59c94815-1cab-4416-8ccc-412558709fdb",
+    "amount": "225",
+    "custom_domain": "www.acces-concert.fr",
+    "shop_domain": "www.acces-concert.fr",
+    "phone": "0613823583",
+    "products": [
+      {
+        "id": "categorie_2_allee",
+        "qty": 2,
+        "city": "BOULEVARD DES JARDINIERS 06200 NICE - FRANCE",
+        "name": "CATEGORIE 2 ALLEE",
+        "venue": "ALLIANZ RIVIERA",
+        "artist": "The Weeknd",
+        "image_url": "https://ztyghyiktvpyprgvjrvb.supabase.co/storage/v1/object/public/media/events/the-weeknd-after-hours-til-dawn-tour/882360da-d3f3-4a23-b5ee-9a568e4b5abc.jpeg",
+        "price_cents": 11250,
+        "session_label": "Mercredi 22 juillet 2026 à 19:00"
+      }
+    ],
+    "last_reminder_sent_at": "2025-09-17 20:00:09.456",
+    "fbp": "fb.1.1758137013242.632931865337076611",
+    "fbc": "fb.1.1758137013.PAZXh0bgNhZW0BMABhZGlkAasn140OghcBpw_mhMdRo_tuQmOrPu83-RpcLN9MH3w8a6SvM8Uz5ESTccEWsjt2v1wb7gzI_aem_Oz2XJ-Bi3Nqx7Ka2HtQ_xQ",
+    "synced_to_pipedrive": false,
+    "reminders_count": 1,
+    "promo_code": null,
+    "discount": null,
+    "currency": "EUR",
+    "lead_created_at": "2025-09-17 19:26:44.925343+00"
+  }
+]

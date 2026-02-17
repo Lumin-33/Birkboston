@@ -1,1 +1,58 @@
-node_modules
+# ✅ Dépendances
+node_modules/
+
+# ✅ Dossiers de build
+.next/
+out/
+dist/
+coverage/
+
+# ✅ Fichiers de logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ✅ Fichiers sensibles / config
+.env
+.env.*
+!.env.example
+
+# ✅ Fichiers système
+.DS_Store
+*.tsbuildinfo
+
+# ✅ IDEs
+.vscode/
+.idea/
+
+# ✅ Supabase
+.supabase/
+supabase/.temp/
+supabase/migrations/**/migrations.lock
+
+# ✅ Vercel
+.vercel/
+
+# ✅ Autres (si tu utilises GitHub Copilot ou TurboRepo)
+turbo/
+copilot.json
+
+# ✅ Lock files (tu peux les garder si tu veux des builds reproductibles)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+# --- env secrets ---
+.env
+.env.*
+!.env.example
+
+# Vercel local files
+.vercel
+.env
+.env.*
+!.env.example
+.vercel
+bun.lockb
+bun.lockb
+_main-deploy/

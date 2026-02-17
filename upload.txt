@@ -1,0 +1,44 @@
+import { createClient } from '@supabase/supabase-js'
+import dotenv from 'dotenv'
+import slugify from 'slugify'
+import products from '@/data/products.json' 
+
+dotenv.config()
+
+const supabase = createClient(
+  process.env.SUPABASE_URL!,
+  process.env.SUPABASE_ANON_KEY!
+)
+
+const SHOP_ID = process.env.SHOP_ID // ← doit être défini dans le .env
+const CATEGORY_ID = process.env.CATEGORY_ID // ← optionnel pour assigner une catégorie
+
+async function uploadProducts() {
+  for (const p of products) {
+    const slug = slugify(p.name, { lower: true, strict: true })
+
+    const { data, error } = await supabase.from('products').insert([
+      {
+        shop_id: SHOP_ID,
+        category_id: CATEGORY_ID || null,
+        name: p.name,
+        description: '',
+        //price: parseFloat(p.newPrice.replace(',', '.').replace(/[^\d.]/g, '')),
+        stock: 5, // ← par défaut
+        image_url: p.image,
+        is_active: true,
+        slug: slug,
+      },
+    ])
+
+    if (error) {
+      console.error('Erreur Supabase :', error.message)
+    } else {
+      console.log('✅ Produit inséré :', p.name)
+    }
+  }
+}
+
+uploadProducts().then(() => {
+  console.log('✅ Tous les produits ont été traités.')
+})

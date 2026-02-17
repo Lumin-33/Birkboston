@@ -1,0 +1,750 @@
+{
+  "tm": {
+    "headliners": "Upcoming matches",
+    "seeMore": "Show more",
+    "empty": "No matches found.",
+    "loading": "Loading…",
+    "moreCities": "Other leagues",
+    "eventsFound": "Our available events",
+    "ticketFromShort": "From",
+    "thankyou": {
+      "title": "Thank you, your order is confirmed",
+      "badgeTitle": "Your tickets are guaranteed",
+      "badgeText": "Tickets guaranteed",
+      "orderNumber": "Order No.",
+      "copyTitle": "Copy",
+      "copy": "Copy",
+      "copied": "Copied ✓",
+      "internalId": "Internal ID (Stripe)",
+      "intro": {
+        "withArtist": "Hi {name},<br/>thanks for your trust. Your order is confirmed and <b>your tickets are guaranteed</b> for <b>{artist}</b>.<br/>Due to <b>high demand</b>, delivery of the <b>e-tickets (PDF with QR code)</b> will occur within <b>3–5 business days</b>. You’ll receive a <b>tracking email</b> as soon as they’re available.",
+        "noArtist": "Hi {name},<br/>thanks for your trust. Your order is confirmed and <b>your tickets are guaranteed</b>.<br/>Due to <b>high demand</b>, delivery of the <b>e-tickets (PDF with QR code)</b> will occur within <b>3–5 business days</b>. You’ll receive a <b>tracking email</b> as soon as they’re available."
+      },
+      "date": "Date",
+      "venue": "Venue",
+      "orderDetails": "Order details",
+      "status": {
+        "paid": "Paid",
+        "pending": "Pending",
+        "failed": "Failed"
+      },
+      "imageUnavailable": "(image unavailable)",
+      "seatmapAlt": "Seating map",
+      "subtotal": "Subtotal",
+      "qtyPlace": "{count, plural, one {TICKET} other {TICKETS}}",
+      "sessionSubtotal": "Session subtotal",
+      "totalPaidLabel": "Total amount paid",
+      "insurance": {
+        "allianzAlt": "Allianz Assistance",
+        "heading": "Ticket cancellation insurance",
+        "text": "You have subscribed to the cancellation insurance offered by Allianz Assistance.",
+        "amountLabel": "Amount paid:"
+      },
+      "dayOfShow": {
+        "title": "On the day of the show"
+      },
+      "customer": {
+        "name": "Name",
+        "fallback": "Customer",
+        "email": "Email",
+        "phone": "Phone",
+        "address": "Address",
+        "city": "City",
+        "country": "Country"
+      },
+      "help": {
+        "prefix": "Need help?",
+        "faq": "Check the FAQ",
+        "suffix": "or simply reply to your confirmation email."
+      }
+    },
+    "myOrdersPage": {
+      "title": "My orders & e-tickets",
+      "subtitle": "Find your tickets by entering your order reference. You can download all e-tickets as a PDF.",
+      "order_ref_label": "Order reference",
+      "placeholder_ref": "e.g. tm-category-1--********",
+      "download_all": "Download all tickets (PDF)",
+      "open_first_ticket": "Open ticket page 1",
+      "invalid_ref": "Invalid reference. Example: tm-category-1--********",
+      "error_open_ticket": "Unable to open the ticket. Please try again shortly.",
+      "recent_refs": "Recent references",
+      "where_find_ref": "Where can I find my reference?",
+      "where_find_ref_desc": "It appears in your confirmation email (e.g. tm-category-1--********). If you need help, contact",
+      "help_faq": "Need help? FAQ & contact",
+      "quick_link": "Quick verification link:"
+    },
+    "alerts": {
+      "title": "Get",
+      "titleHighlight": "alerts",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "optinText": "I agree to receive personalized alerts (pre-sales, news, deals). I can unsubscribe at any time.",
+      "cta": "Enable my alerts",
+      "privacyPolicy": "privacy policy",
+      "rgpd": {
+        "part1": "We use your information to provide our services and inform you about pre-sales, news or deals for concerts and shows, personalized based on the information we hold and your interactions with us. This includes receiving your tickets, being notified of major changes (cancellation, postponement…), receiving tailored marketing, and making future orders easier. You can withdraw consent at any time via the unsubscribe link in each email. For more info, see our",
+        "part2": "In accordance with GDPR (No. 2016/679) and the French law of January 10, 1978 as amended, you can exercise your rights (information, access, objection, rectification, erasure) by mail to ‘Ticketnet – Immeuble CityLife – 28 allée d’Aquitaine – 92000 Nanterre’ or via our online form.",
+        "part3": "This site is protected by reCAPTCHA. Google’s Privacy Policy and Terms of Service apply."
+      },
+      "modal": {
+        "title": "Premium newsletter enabled",
+        "subtitle": "You will now receive:",
+        "item1": "Early access to the most in-demand <b>pre-sales</b>",
+        "item2": "Priority alerts for <b>on-sales</b> and date changes",
+        "item3": "Exclusive offers based on your favorite artists and cities",
+        "badge": "Official Ticketmaster space",
+        "dataSafe": "Your data is protected and never sold.",
+        "continue": "Continue"
+      }
+    },
+    "official": "Official partner",
+    "eventsInYourCity": "Events near you",
+    "deals": "Deals",
+    "signIn": "Sign in",
+    "tagline": "Concerts, shows, sports & leisure — made simple.",
+    "searchPlaceholder": "Artist, venue, city…",
+    "search": "Search",
+    "noResale": "No resale for this category",
+    "menu": "Menu",
+    "close": "Close",
+    "myOrders": "My orders",
+    "viewTickets": "View my tickets",
+    "storePickup": "Store pickup",
+    "cancellationInsurance": "Cancellation insurance",
+    "help": "Help",
+    "yourOutingsIn": "Your events in",
+    "nav": {
+      "concert": "Concert",
+      "festival": "Festival",
+      "show": "Show",
+      "theatreHumour": "Theatre & Comedy",
+      "theatreShort": "Theatre",
+      "sport": "Sport",
+      "familyLeisure": "Family & Leisure",
+      "familyShort": "Family",
+      "changeToFr": "Switch language to French",
+      "changeToEn": "Switch language to English",
+      "changeToEs": "Switch language to Spanish",
+      "changeToDe": "Switch language to German",
+      "changeToIt": "Switch language to Italian",
+      "currentLangLabel": "Current language:",
+      "short": {
+        "fr": "FR",
+        "en": "EN",
+        "es": "ES",
+        "de": "DE",
+        "it": "IT"
+      },
+      "utility": "100% Official & Guaranteed ticketing",
+      "notAvailable": "Resale not available in this category",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "viewCart": "View cart",
+      "account": "My account",
+      "goToCity": "See events in {city}",
+      "drawer": {
+        "title": "Menu",
+        "mainCities": "Top cities",
+        "soon": "Coming soon",
+        "notAvailableTip": "Resale available soon"
+      }
+    },
+    "searchAria": "Search an event, artist or venue",
+    "suggest": {
+      "recentSearches": "Recent searches",
+      "artists": "Artists",
+      "cities": "Cities",
+      "venues": "Venues",
+      "months": "Months",
+      "noSuggestions": "No suggestions."
+    },
+    "bestSellers": "Best sellers",
+    "scarcity": {
+      "ultra": "Ultra limited",
+      "very": "Very limited",
+      "limited": "Limited stock",
+      "soldOutResale": "Sold-out events — tickets on resale",
+      "veryLimited": ": very limited availability, stock varies.",
+      "lowStockCount": "{count} events with <b>last tickets</b>"
+    },
+    "citySelector": {
+      "heading": "Explore by city",
+      "nearMe": "Near me",
+      "label": "City",
+      "placeholder": "Search a city (e.g. Saint-Herblain, Décines-Charpieu…)",
+      "noResults": "No city found. Try “Saint-” instead of “St”.",
+      "showAll": "Show all cities",
+      "hideAll": "Hide",
+      "aria": {
+        "viewCity": "See events in {city}"
+      }
+    },
+    "reserve": "Book",
+    "ticketFrom": "Ticket from",
+    "preSale": "Pre-sale",
+    "seatChoice": "Choose on map",
+    "resale": "Resale",
+    "previous": "Previous",
+    "next": "Next",
+    "filters": {
+      "genres": "Genres",
+      "cities": "Cities",
+      "dates": "Dates",
+      "deals": "Deals",
+      "clear": "Clear filters",
+      "citiesAll": "All cities"
+    },
+    "sort": {
+      "relevance": "Relevance",
+      "date": "Date",
+      "price": "Price",
+      "popular": "Popular"
+    },
+    "reset": "reset",
+    "noResults": "No results with these filters. Try widening date or price.",
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "paginationSummary": "Page {page} / {totalPages} — {shown} shown of {total}",
+    "cookie": {
+      "text": "We use cookies to improve your experience. Choose your preferences.",
+      "settings": "Settings",
+      "accept": "Accept",
+      "decline": "Decline",
+      "reject": "Decline",
+      "settingsTitle": "Cookie settings",
+      "essential": "Essential (always active)",
+      "analytics": "Analytics (audience measurement)",
+      "save": "Save"
+    },
+    "breadcrumbs": {
+      "home": "Home",
+      "aria": "Breadcrumb",
+      "concert": "Concert",
+      "category": "Category"
+    },
+    "home": {
+      "introMobile": {
+        "part1": "With {brand}, enjoy an official ticket resale platform. Safe, simple and fast: resell with confidence or find tickets for your favorite artists."
+      },
+      "introDesktop": {
+        "part1": "{brand} is dedicated to official resale. Sell safely or buy with confidence from other fans. Simple, reliable and guaranteed — the ideal solution for your outings with friends, family or for a unique gift."
+      }
+    },
+    "sessionLabel": "Session",
+    "eventFallback": "Event",
+    "info": "Info",
+    "date": {
+      "months": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "monthsShort": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "weekdays": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "weekdaysShort": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "yesterday": "Yesterday",
+      "from": "From",
+      "until": "Until",
+      "all": "All dates",
+      "dateQuick": {
+        "all": "All",
+        "today": "Today",
+        "weekend": "This weekend",
+        "7days": "7 days",
+        "month": "This month"
+      },
+      "formats": {
+        "short": "DD MMM",
+        "long": "MMMM D, YYYY",
+        "iso": "YYYY-MM-DD"
+      },
+      "patterns": {
+        "long": "{monthName} {day}, {year}",
+        "longWeekday": "{weekday}, {monthName} {day}, {year}",
+        "rangeSameMonth": "{monthName} {dayStart}–{dayEnd}, {year}",
+        "rangeDiffMonth": "{monthNameStart} {dayStart} – {monthNameEnd} {dayEnd}, {year}",
+        "rangeDiffYear": "{monthNameStart} {dayStart}, {yearStart} – {monthNameEnd} {dayEnd}, {yearEnd}"
+      }
+    },
+    "event": {
+      "startingFrom": "Starting from {date}",
+      "error": {
+        "title": "Oops, something went wrong",
+        "message": "The event was not found or is temporarily unavailable.",
+        "retry": "Retry",
+        "backToHome": "Back to home",
+        "locale": {
+          "code": "en"
+        }
+      }
+    },
+    "chooseOnPlan": "Choose your seats on the map",
+    "ticketTypes": {
+      "chooseSession": "Choose your session",
+      "sessionSelect": "Session selection",
+      "ticketTypes": "Ticket types",
+      "unselectAll": "Unselect all",
+      "standardTickets": "Standard tickets",
+      "normalRate": "STANDARD RATE",
+      "freePlacement": "(Free seating*)",
+      "soldOut": "SOLD OUT",
+      "soldOutCategory": "Category sold out",
+      "add": "Add",
+      "chooseCategory": "Choose category {name}",
+      "removeTicket": "Remove one {name} ticket",
+      "addTicket": "Add one {name} ticket",
+      "deleteTicket": "Delete {name}",
+      "detail": "Detail",
+      "noTicketSelected": "No ticket selected.",
+      "category": "Category",
+      "ticket": "Ticket",
+      "tickets": "Tickets",
+      "close": "Close",
+      "validate": "Validate",
+      "reserve": "Book"
+    },
+    "cart": {
+      "title": "Your reservation",
+      "titleMulti": "Your reservation (multiple events)",
+      "emptyTitle": "Empty cart",
+      "emptyText": "Your cart is empty.",
+      "timeLeft": "Time left to complete your order:",
+      "holdNotice": "Your tickets are temporarily held in your cart",
+      "holdNoticeMultiple": "Your tickets for multiple events are temporarily held in your cart",
+      "confirmClear": "Cancel and empty the cart?",
+      "empty": "No cart in progress.",
+      "backToPlan": "back to map",
+      "ticketReserved": "ticket reserved",
+      "ticketsReserved": "tickets reserved",
+      "expiredTitle": "Your reservation has expired",
+      "expiredAction": "Return to the map to renew the hold.",
+      "aria": {
+        "back": "Back",
+        "cancel": "Cancel and empty the cart",
+        "otherOrder": "Other order",
+        "checkout": "Proceed to payment"
+      },
+      "returnHome": "Back to home",
+      "subtotal": "Subtotal",
+      "qtyLabel": "{count, plural, one {# TICKET} other {# TICKETS}}",
+      "sessionSubtotal": "Session subtotal",
+      "cancel": "Cancel",
+      "otherOrder": "Other order",
+      "checkout": "Proceed to payment",
+      "insurance": {
+        "heading": "Insure your ticket against unforeseen events",
+        "checkboxAria": "Add cancellation insurance",
+        "groupAria": "Ticket cancellation insurance",
+        "totalLabel": "TOTAL",
+        "docLabel": "Insurance Product Information Document",
+        "and": "and",
+        "termsLabel": "Terms & Conditions",
+        "declarationLabel": "Privacy Notice",
+        "part1": "Refund up to 100% (max €1,000 per order) if you cannot attend for a covered reason, including illness, travel delay or accident.",
+        "postscript": "If the organizer cancels the event, they will handle the refund. Certain exclusions apply.",
+        "assureText": "Add the cancellation insurance offered by Allianz Assistance",
+        "addInsurance": "Add the cancellation insurance offered by Allianz Assistance",
+        "productName": "Cancellation insurance",
+        "selectingText": "By selecting this option:",
+        "confirmRead": "I confirm I have read the",
+        "comma": ",",
+        "generalConditions": "Terms & Conditions",
+        "privacyDeclaration": "Privacy Notice",
+        "digitalFormat": " in digital format.",
+        "verifiedNeeds": "This insurance meets my needs and I understand the coverage terms."
+      },
+      "expired": {
+        "title": "Time expired",
+        "body1": "Your time to complete the order has expired.",
+        "body2": "Please make a new reservation to finalize your order.",
+        "returnHome": "Back to home"
+      },
+      "totalAmountLabel": "Total reservation amount: {amount}",
+      "totalAmount": "Total amount",
+      "about": {
+        "faq": "Help / FAQ / Contact",
+        "alertes": "Your alerts & newsletters"
+      }
+    },
+    "releaseOnExpire": "Release when timer expires",
+    "total": "Total",
+    "back": "Back",
+    "eTicket": "eTicket ✓",
+    "collector": "Collector ticket",
+    "billing": {
+      "pageTitle": "Order area",
+      "invalidLink": "Invalid or incomplete link. Enter your email and order number to receive a secure link.",
+      "orderTitle": "Order {orderId}",
+      "subtitleWithName": "Hi {name}, tracking and tickets below.",
+      "subtitleNoName": "Tracking and tickets below.",
+      "pendingTitle": "E-tickets sent automatically D-2",
+      "pendingText": "Your e-tickets will be sent to {email} two days before the event.",
+      "insuranceActive": "Cancellation insurance active",
+      "availableTitle": "E-tickets available",
+      "availableText": "Download your tickets below.",
+      "orderDetail": "Order detail",
+      "quantity": "Quantity: {qty}",
+      "amountLabel": "Total amount paid",
+      "myTickets": "My tickets",
+      "download": "Download",
+      "noPdf": "No PDF yet. Come back D-2: they will appear here automatically.",
+      "needHelpFaq": "Need help? See the FAQ"
+    },
+    "faq": {
+      "pageTitle": "Help / FAQ / Contact",
+      "pageDescription": "Browse the categories below. Click to open and read without leaving the page.",
+      "conditions": {
+        "title": "Events with special terms of sale",
+        "q1": "What does it mean?",
+        "a1": "Some events impose specific rules (purchase limits, access rules, ID checks, etc.). Always review the conditions before checkout.",
+        "q2": "Can I resell these tickets?",
+        "a2": "Resale may be restricted or prohibited depending on the organizer. Check the event’s conditions."
+      },
+      "wallet": {
+        "title": "Fan Wallet: your phone is your ticket",
+        "q1": "How does it work?",
+        "a1": "Your ticket is digital and available on mobile. Show the QR/Code at entry, even offline if the app saved it.",
+        "q2": "Can I transfer my ticket?",
+        "a2": "Yes if the event allows it. Transfers are done from your mobile tickets area."
+      },
+      "resale": {
+        "title": "Official fan-to-fan resale (AccessConcerts)",
+        "q1": "What is official resale?",
+        "a1": "A secure service operated by AccessConcerts: tickets are verified, the QR code is reissued to the buyer and the old one is invalidated. No physical meeting, no fake-ticket risk.",
+        "q2": "List a ticket for resale",
+        "a2": "From your order, select the ticket then ‘List for resale’. Pricing is regulated by the organizer to protect buyers and sellers.",
+        "q3": "Is buying a resold ticket safe?",
+        "a3": "Yes. The resold ticket is re-generated in your name and delivered to your account. The seller is paid only after the sale is validated.",
+        "q4": "Cancel a resale",
+        "a4": "As long as the ticket hasn’t been bought, you can cancel the resale from your order. Once sold, it’s final.",
+        "q5": "Need help or event not eligible",
+        "a5": "Not all organizers open resale. Contact us: {email}"
+      },
+      "store": {
+        "title": "How to collect tickets in store?",
+        "q1": "Required documents",
+        "a1": "Bring your order confirmation and an ID. Collection is at the indicated partner counter."
+      },
+      "cancel": {
+        "title": "What if my event is cancelled or postponed?",
+        "q1": "Cancellation",
+        "a1": "In case of cancellation, refund terms are sent by email and in your order space.",
+        "q2": "Postponement",
+        "a2": "Your tickets remain valid for the new dates unless stated otherwise. You’ll receive instructions if an exchange is required."
+      },
+      "account": {
+        "title": "How to manage my account?",
+        "q1": "Access my orders",
+        "a1": "Go to ‘My orders’. Download e-tickets, manage transfers and resale.",
+        "q2": "Edit my info",
+        "a2": "Update email, phone and communication preferences from your profile."
+      },
+      "reserve": {
+        "title": "How to book tickets?",
+        "q1": "Booking steps",
+        "a1": "Pick the event, select quantity and category, then complete secure payment."
+      },
+      "track": {
+        "title": "How to track my orders?",
+        "q1": "Real-time tracking",
+        "a1": "See each ticket’s status (active, transferred, on resale) and download your e-tickets from history."
+      },
+      "plan": {
+        "title": "How to choose seats on the map?",
+        "q1": "Interactive map",
+        "a1": "Use the 2D/3D plan to zoom by zone, compare categories and preview the seat view."
+      },
+      "eticket": {
+        "title": "E-Ticket / M-Ticket: how does it work?",
+        "q1": "PDF e-ticket",
+        "a1": "Download your PDF and show the code at entry (printed or on screen).",
+        "q2": "M-ticket",
+        "a2": "Mobile ticket in app/wallet, scanned directly from your smartphone."
+      },
+      "insurance": {
+        "title": "Cancellation insurance: how it works",
+        "q1": "Principle",
+        "a1": "A paid option at checkout covering certain contingencies detailed in the insurer’s terms."
+      },
+      "presale": {
+        "title": "What are pre-sales for?",
+        "q1": "Early access",
+        "a1": "Priority access to ticketing during a limited window, often via access code."
+      },
+      "platinum": {
+        "title": "What is the Platinum program?",
+        "q1": "Principle",
+        "a1": "Premium seats dynamically priced by the organizer according to demand."
+      },
+      "giftcard": {
+        "title": "AccesConcert gift cards",
+        "q1": "Use",
+        "a1": "Apply the gift code at checkout. Valid on a selection of events under current terms."
+      },
+      "collector": {
+        "title": "Collector™ ticket: a keepsake for fans",
+        "q1": "What is it?",
+        "a1": "A physical collector ticket shipped after purchase (if eligible), in addition to admission."
+      },
+      "contact": {
+        "title": "Contact us",
+        "q1": "Need assistance?",
+        "a1": "Check the sections above. For official resale topics, use the form below or write to {email}."
+      }
+    },
+    "validation": {
+      "required": "Required",
+      "invalidEmail": "Invalid email"
+    },
+    "form": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phone": "Phone",
+      "zip": "ZIP/Postal code",
+      "city": "City",
+      "title": "Your information",
+      "madam": "Ms",
+      "mister": "Mr",
+      "country": "Country",
+      "marketingOptIn": "Yes, I want to receive pre-sales and news.",
+      "personalizationOptIn": "I agree to a personalized experience."
+    },
+    "checkout": {
+      "redirecting": "Redirecting…",
+      "payNow": "Pay now",
+      "initializingCredit": "Initializing your credited order…",
+      "paymentFailed": "Payment could not start. Please try again.",
+      "creditNotCover": "Your credit doesn’t cover the total. Missing {needed} €.",
+      "creditExceeded": "The total ({total}) exceeds your available credit ({credit}). Please reduce your cart or choose cheaper tickets.",
+      "expired": "Your reservation has expired. Go back to the map to renew the hold.",
+      "label": "Confirmation & Payment",
+      "return": {
+        "incompleteTitle": "Payment not completed",
+        "cannotRetrieve": "Could not retrieve the Stripe session.",
+        "backToPayment": "Back to payment",
+        "statusLabel": "Status:"
+      },
+      "backToCart": "Back to cart",
+      "securePaymentVia": "Secure payment via {provider}",
+      "totalShort": "Total amount",
+      "descriptionFallback": "TicketsMaster cart"
+    },
+    "revente": {
+      "title": "Contact resale support",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "placeholderEmail": "you@example.com",
+      "cancel": "Cancel",
+      "send": "Send",
+      "sending": "Sending…",
+      "sentTitle": "Message sent",
+      "sentThanks": "Thanks {name}! Our team will get back to you shortly.",
+      "ctaTitle": "Question about official resale?",
+      "ctaText": "The AccesConcert team is here for you.",
+      "ctaButton": "📩 Contact resale support",
+      "leadText": "Leave your details and we’ll reply quickly.",
+      "orWriteUs": "Or write to us directly:"
+    },
+    "footer": {
+      "officialBadge": "Official resale space",
+      "qualityTitle": "Quality commitment",
+      "quality": {
+        "official": "Official ticketing",
+        "item1": "Tickets guaranteed at entry",
+        "item2": "Secure payment",
+        "item2Sub": "(Secure Internet Payment Services)",
+        "item3": "Priority customer support",
+        "item3Sub": "Verified reviews",
+        "note": "100% Official ticketing • Secure payment • Verified reviews"
+      },
+      "aboutTitle": "AccesConcert & you",
+      "about": {
+        "alertes": "Your alerts & newsletters",
+        "faq": "Help / FAQ / Contact"
+      },
+      "serviceTitle": "AccesConcert  Resale service",
+      "service": {
+        "assurance": "Cancellation insurance"
+      },
+      "features": {
+        "help": {
+          "title": "Help / FAQ / Contact",
+          "desc": "Instant answers online"
+        },
+        "store": {
+          "title": "Store pickup",
+          "desc": "+1600 partner points in France"
+        },
+        "plan": {
+          "title": "3D seat selection",
+          "desc": "Book the seat that fits you"
+        },
+        "insurance": {
+          "title": "Cancellation insurance",
+          "desc": "Book with peace of mind"
+        }
+      },
+      "legal": {
+        "terms": "Terms of sale",
+        "resaleTerms": "Resale terms of use",
+        "privacy": "Privacy policy",
+        "cookies": "Cookies",
+        "manageCookies": "Manage my cookies",
+        "imprint": "Legal notice",
+        "faq": "Help / FAQ",
+        "contact": "Contact",
+        "accessibility": "Accessibility"
+      },
+      "copyright": "© {year} {brand}. All rights reserved."
+    },
+    "categories": {
+      "concert": "Concert",
+      "festival": "Festival",
+      "show": "Show",
+      "theatre": "Theatre",
+      "sport": "Sport",
+      "family": "Family"
+    },
+    "nba": {
+      "available": "Available",
+      "soon": "Coming soon"
+    },
+    "queue": {
+      "title": {
+        "line1": "You are now in",
+        "line2": "the waiting line."
+      },
+      "subtitle": "When it’s your turn, you’ll be able to access the booking site.",
+      "peopleBefore": "Visitors ahead of you in line:",
+      "estimatedTime": "Your estimated waiting time:",
+      "lastRefresh": "Last refresh",
+      "idLabel": "Queue ID",
+      "lessThanMinute": "Less than a minute",
+      "minutes": "~ {count} minutes",
+      "minute": "~ 1 minute"
+    },
+    "infoBox": {
+      "fr": {
+        "title": "Information importante",
+        "heading": "OBTENTION DES BILLETS",
+        "item1": "Les billets pour cet évènement seront disponibles par internet uniquement et seront limités à 8 billets par acheteur.",
+        "item2": "Les billets ne seront disponibles qu’au format e-tickets / m-tickets (aucun envoi postal, ni retrait magasin).",
+        "item3": "Les billets e-tickets / m-tickets définitifs pourront être téléchargés depuis votre compte client quelques jours avant le concert.",
+        "item4": "Vous recevrez un mail d’information dès que votre commande pourra être téléchargée.",
+        "item5": "Les contremarques émises à l’issue de votre commande ne permettent pas l’entrée à l’événement.",
+        "item6": "Vous devrez impérativement télécharger les e-tickets / m-tickets définitifs quelques jours avant l’événement."
+      },
+      "en": {
+        "title": "Important information",
+        "heading": "GETTING TICKETS",
+        "item1": "Tickets for this event will be available online only and will be limited to 8 tickets per buyer.",
+        "item2": "Tickets will only be available in an e-tickets / m-tickets format (no postage or store pick-up).",
+        "item3": "Final e-tickets / m-tickets can be downloaded from your customer account a few days before the concert.",
+        "item4": "You will receive an information email as soon as your order can be downloaded.",
+        "item5": "The countermarks issued at the end of your order do not allow entry to the event.",
+        "item6": "You must download the final e-tickets / m-tickets a few days before the event."
+      }
+    },
+    "festivalsPage": {
+      "title": "Festivals",
+      "backToList": "Back to festivals",
+      "notFound": "Festival not found",
+      "noFestivals": "No festivals available.",
+      "artists": "Festival artists",
+      "lineup": "Festival lineup",
+      "noArtists": "No artists listed.",
+      "noTickets": "No tickets available",
+      "loading": "Loading..."
+    },
+    "general": {
+      "loading": "Loading...",
+      "notFound": "Festival not found",
+      "back": "Back",
+      "from": "From",
+      "lineup": "Festival line-up",
+      "total": "Total",
+      "tickets": "ticket(s)",
+      "clear": "Clear selection",
+      "reserve": "Reserve"
+    },
+    "festivalsPage": {
+      "title": "Festivals",
+      "noFestivals": "No festivals available.",
+      "preSale": "On sale soon",
+      "ticketFrom": "from",
+      "viewTickets": "View tickets",
+      "artists": "Festival lineup",
+      "noArtists": "No artists listed."
+    },
+    "flags": {
+      "eTicket": "eTicket",
+      "collector": "Collector",
+      "seatmap": "Free seating",
+      "resale": "Resale"
+    }
+  },
+  "assuranceAnnulation": {
+    "title": "Ticket cancellation insurance",
+    "subtitle": "Protect your tickets from unforeseen events",
+    "description": "Add optional coverage: refund may be possible according to the insurer’s terms if you can’t attend.",
+    "consultTerms": "View terms & conditions",
+    "termsLink": "Terms & conditions",
+    "consultDocument": "View the information document",
+    "documentLink": "Product information document",
+    "logoAlt": "Allianz Assistance"
+  },
+  "error": {
+    "title": "Oops, something went wrong",
+    "description": "An error occurred. Please try again shortly.",
+    "home": "Back to home",
+    "retry": "Retry"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you’re looking for doesn’t exist or was moved."
+  }
+}

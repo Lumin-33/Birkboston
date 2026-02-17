@@ -1,0 +1,748 @@
+{
+  "tm": {
+    "headliners": "Prochaines rencontres",
+    "seeMore": "Voir plus",
+    "empty": "Aucun match trouvé.",
+    "loading": "Chargement…",
+    "moreCities": "Autres ligues",
+    "eventsFound": "Nos événements disponibles",
+    "ticketFromShort": "À partir de",
+    "thankyou": {
+      "title": "Merci, votre commande est confirmée",
+      "badgeTitle": "Vos billets sont garantis",
+      "badgeText": "Billets garantis",
+      "orderNumber": "N° de commande",
+      "copyTitle": "Copier",
+      "copy": "Copier",
+      "copied": "Copié ✓",
+      "qtyPlace": "{count, plural, one {# PLACE} other {# PLACES}}",
+      "totalPaidLabel": "Montant total payé",
+      "seatmapAlt": "Plan de salle",
+      "internalId": "ID interne (Stripe)",
+      "intro": {
+        "withArtist": "Bonjour {name},Merci pour votre confiance. Votre commande est bien confirmée et vos billets sont garantis pour <b>{artist}</b>, l’envoi des <b>e-tickets (PDF avec QR code)</b>. Vous recevrez un <b>e-mail de suivi</b> dès qu’ils seront disponibles.",
+        "noArtist": "Bonjour {name},Merci pour votre confiance. Votre commande est bien confirmée et <.>vos billets sont garantis.<br/></b>, l’envoi des <b>e-tickets (PDF avec QR code)</b>"
+      },
+      "date": "Date",
+      "venue": "Lieu",
+      "orderDetails": "Détail de la commande",
+      "status": {
+        "paid": "Payé",
+        "failed": "Échoué"
+      },
+      "imageUnavailable": "(visuel indisponible)",
+      "subtotal": "Sous-total",
+      "sessionSubtotal": "Sous-total séance",
+      "insurance": {
+        "heading": "Assurance annulation billetterie",
+        "amountLabel": "Montant payé :",
+        "text": "Cette assurance vous permet d’être remboursé en cas d’annulation de l’événement."
+      },
+      "dayOfShow": {
+        "title": "Le jour du concert"
+      },
+      "customer": {
+        "name": "Nom",
+        "fallback": "Client",
+        "email": "Email",
+        "phone": "Téléphone",
+        "address": "Adresse",
+        "city": "Ville",
+        "country": "Pays"
+      },
+      "help": {
+        "prefix": "Besoin d’aide ?",
+        "faq": "Consultez la FAQ",
+        "suffix": "ou répondez directement à l’e-mail de confirmation."
+      }
+    },
+    "myOrdersPage": {
+      "title": "Mes commandes & e-tickets",
+      "subtitle": "Retrouvez vos billets en entrant votre référence de commande. Vous pourrez télécharger l’ensemble des e-tickets en PDF.",
+      "order_ref_label": "Référence de commande",
+      "placeholder_ref": "ex: tm-categorie-1--********",
+      "download_all": "Télécharger tous les billets (PDF)",
+      "open_first_ticket": "Ouvrir le billet page 1",
+      "invalid_ref": "Référence invalide. Exemple : tm-categorie-1--********",
+      "error_open_ticket": "Impossible d’ouvrir le billet. Réessayez dans un instant.",
+      "recent_refs": "Références récentes",
+      "where_find_ref": "Où trouver ma référence ?",
+      "where_find_ref_desc": "Elle figure dans l’email de confirmation (ex. tm-categorie-1--********). En cas de difficulté, contactez",
+      "help_faq": "Besoin d’aide ? FAQ & contact",
+      "quick_link": "Lien de vérification rapide :"
+    },
+    "alerts": {
+      "title": "Recevoir les",
+      "titleHighlight": "alertes",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceholder": "vous@exemple.com",
+      "optinText": "J’accepte de recevoir des alertes personnalisées (préventes, actualités, bons plans). Je pourrai me désabonner à tout moment.",
+      "cta": "Activer mes alertes",
+      "privacyPolicy": "politique de confidentialité",
+      "rgpd": {
+        "part1": "Nous utilisons vos informations pour vous fournir nos services et vous informer des préventes, actualités ou bons plans concerts et spectacles, de manière personnalisée selon les informations que nous détenons et vos interactions avec nous. Elles permettent notamment de recevoir vos billets, d’être prévenu en cas de modification majeure (annulation, report…), de recevoir des offres marketing adaptées et de faciliter vos prochaines commandes. Vous pouvez exercer votre droit de rétractation à tout moment via le lien de désinscription présent dans chaque e-mail. Pour plus d’informations, consultez notre",
+        "part2": "Conformément au RGPD (n°2016/679) et à la loi du 10 janvier 1978 modifiée, vous pouvez exercer vos droits (information, accès, opposition, rectification, suppression) par courrier « Ticketnet – Immeuble CityLife – 28 allée d’Aquitaine – 92000 Nanterre » ou via notre formulaire en ligne.",
+        "part3": "Ce site est protégé par reCAPTCHA. La Politique de confidentialité et les Conditions d’utilisation de Google s’appliquent."
+      },
+      "modal": {
+        "title": "Newsletter Premium activée",
+        "subtitle": "Vous recevrez désormais :",
+        "item1": "Accès anticipé aux <b>préventes</b> les plus demandées",
+        "item2": "Alertes prioritaires sur les <b>mises en vente</b> et reports",
+        "item3": "Offres exclusives, selon vos artistes et villes favoris",
+        "badge": "Espace officiel Ticketmaster",
+        "dataSafe": "Vos données sont protégées et ne sont jamais revendues.",
+        "continue": "Continuer"
+      }
+    },
+    "official": "Partenaire officiel",
+    "eventsInYourCity": "Des sorties près de chez vous",
+    "deals": "Bons plans",
+    "signIn": "Se connecter",
+    "tagline": "Concerts, spectacles, sports et loisirs — en toute simplicité.",
+    "searchPlaceholder": "Artiste, salle, ville…",
+    "search": "Rechercher",
+    "noResale": "Pas de revente sur cette catégorie",
+    "menu": "Menu",
+    "close": "Fermer",
+    "myOrders": "Mes commandes",
+    "viewTickets": "Voir mes billets",
+    "storePickup": "Retrait magasin",
+    "cancellationInsurance": "Assurance annulation",
+    "help": "Aide",
+    "yourOutingsIn": "Vos sorties à",
+    "nav": {
+      "concert": "Concert",
+      "festival": "Festival",
+      "show": "Spectacle",
+      "theatreHumour": "Théâtre & Humour",
+      "theatreShort": "Théâtre",
+      "sport": "Sport",
+      "familyLeisure": "Famille & Loisirs",
+      "familyShort": "Famille",
+      "changeToFr": "Changer la langue en Français",
+      "changeToEn": "Changer la langue en Anglais",
+      "changeToEs": "Changer la langue en Espagnol",
+      "changeToDe": "Changer la langue en Allemand",
+      "changeToIt": "Changer la langue en Italien",
+      "currentLangLabel": "Langue actuelle :",
+      "short": {
+        "fr": "FR",
+        "en": "EN",
+        "es": "ES",
+        "de": "DE",
+        "it": "IT"
+      },
+      "utility": "Billetterie 100% Officielle et Garantie",
+      "notAvailable": "Revente non disponible dans cette catégorie",
+      "openMenu": "Ouvrir le menu",
+      "closeMenu": "Fermer le menu",
+      "viewCart": "Voir le panier",
+      "account": "Mon compte",
+      "goToCity": "Voir les événements à {city}",
+      "drawer": {
+        "title": "Menu",
+        "mainCities": "Villes principales",
+        "soon": "Bientôt",
+        "notAvailableTip": "Revente bientôt disponible"
+      }
+    },
+    "searchAria": "Rechercher un événement, artiste ou lieu",
+    "suggest": {
+      "recentSearches": "Recherches récentes",
+      "artists": "Artistes",
+      "cities": "Villes",
+      "venues": "Lieux",
+      "months": "Mois",
+      "noSuggestions": "Aucune suggestion."
+    },
+    "bestSellers": "Meilleures ventes",
+    "scarcity": {
+      "ultra": "Ultra limité",
+      "very": "Très limité",
+      "limited": "Stock limité",
+      "soldOutResale": "Événements complets — billets en revente",
+      "veryLimited": ": places très limitées, stock évolutif.",
+      "lowStockCount": "{count} événements avec <b>dernières places</b>"
+    },
+    "citySelector": {
+      "heading": "Explorer par ville",
+      "nearMe": "Autour de moi",
+      "label": "Ville",
+      "placeholder": "Cherchez une ville (ex : Saint-Herblain, Décines-Charpieu…)",
+      "noResults": "Aucune ville trouvée. Essayez “Saint-” au lieu de “St”.",
+      "showAll": "Voir toutes les villes",
+      "hideAll": "Masquer",
+      "aria": {
+        "viewCity": "Voir les événements à {city}"
+      }
+    },
+    "reserve": "Réserver",
+    "ticketFrom": "Billet à partir de",
+    "preSale": "Prévente",
+    "seatChoice": "Choix sur plan",
+    "resale": "Revente",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "filters": {
+      "genres": "Genres",
+      "cities": "Villes",
+      "dates": "Dates",
+      "deals": "Offres préférentielles",
+      "clear": "Effacer les filtres",
+      "citiesAll": "Toutes les villes"
+    },
+    "sort": {
+      "relevance": "Pertinence",
+      "date": "Date",
+      "price": "Prix",
+      "popular": "Populaire"
+    },
+    "reset": "réinitialisez",
+    "noResults": "Aucun résultat avec ces filtres. Essayez d’élargir la période ou le prix.",
+    "pagination": {
+      "previous": "Précédent",
+      "next": "Suivant"
+    },
+    "paginationSummary": "Page {page} / {totalPages} — {shown} affichés sur {total}",
+    "cookie": {
+      "text": "Nous utilisons des cookies pour améliorer votre expérience. Choisissez vos préférences.",
+      "settings": "Paramètres",
+      "accept": "Accepter",
+      "decline": "Tout refuser",
+      "reject": "Tout refuser",
+      "settingsTitle": "Paramètres des cookies",
+      "essential": "Essentiels (toujours actifs)",
+      "analytics": "Analytics (mesure d’audience)",
+      "save": "Enregistrer"
+    },
+    "breadcrumbs": {
+      "home": "Accueil",
+      "aria": "Fil d'ariane",
+      "concert": "Concert",
+      "category": "Catégorie"
+    },
+    "home": {
+      "introMobile": {
+        "part1": "Avec {brand}, profitez d’une plateforme officielle de revente de billets. Sécurisée, simple et rapide, notre plateforme vous permet de revendre vos places en toute confiance ou de trouver celles que vous recherchez pour vos artistes préférés."
+      },
+      "introDesktop": {
+        "part1": "{brand} est dédiée à la revente. Vous pouvez revendre vos billets en toute sécurité ou acheter en confiance auprès d’autres fans. Simple, fiable et garanti, c’est la solution idéale pour vos sorties : entre amis, en famille ou pour un cadeau unique."
+      }
+    },
+    "sessionLabel": "Séance",
+    "eventFallback": "Événement",
+    "info": "Informations",
+    "date": {
+      "months": [
+        "janvier",
+        "février",
+        "mars",
+        "avril",
+        "mai",
+        "juin",
+        "juillet",
+        "août",
+        "septembre",
+        "octobre",
+        "novembre",
+        "décembre"
+      ],
+      "monthsShort": [
+        "janv",
+        "févr",
+        "mars",
+        "avr",
+        "mai",
+        "juin",
+        "juil",
+        "aoû",
+        "sept",
+        "oct",
+        "nov",
+        "déc"
+      ],
+      "weekdays": [
+        "dimanche",
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi",
+        "samedi"
+      ],
+      "weekdaysShort": [
+        "dim",
+        "lun",
+        "mar",
+        "mer",
+        "jeu",
+        "ven",
+        "sam"
+      ],
+      "today": "Aujourd'hui",
+      "tomorrow": "Demain",
+      "yesterday": "Hier",
+      "from": "Du",
+      "until": "Au",
+      "all": "Toutes les dates",
+      "dateQuick": {
+        "all": "Toutes",
+        "today": "Aujourd'hui",
+        "weekend": "Ce week-end",
+        "7days": "7 jours",
+        "month": "Ce mois-ci"
+      },
+      "formats": {
+        "short": "DD MMM",
+        "long": "D MMMM YYYY",
+        "iso": "YYYY-MM-DD"
+      },
+      "patterns": {
+        "long": "{day} {monthName} {year}",
+        "longWeekday": "{weekday} {day} {monthName} {year}",
+        "rangeSameMonth": "{dayStart}-{dayEnd} {monthName} {year}",
+        "rangeDiffMonth": "{dayStart} {monthNameStart} – {dayEnd} {monthNameEnd} {year}",
+        "rangeDiffYear": "{dayStart} {monthNameStart} {yearStart} – {dayEnd} {monthNameEnd} {yearEnd}"
+      }
+    },
+    "event": {
+      "startingFrom": "À partir du {date}",
+      "error": {
+        "title": "Oups, un problème est survenu",
+        "message": "L’événement est introuvable ou temporairement indisponible.",
+        "retry": "Réessayer",
+        "backToHome": "Retour à l’accueil",
+        "locale": {
+          "code": "fr"
+        }
+      }
+    },
+    "chooseOnPlan": "Choisissez vos places sur le plan",
+    "ticketTypes": {
+      "chooseSession": "Choisissez votre séance",
+      "sessionSelect": "Sélection de séance",
+      "ticketTypes": "Types de billet",
+      "unselectAll": "Tout désélectionner",
+      "standardTickets": "Billets standards",
+      "normalRate": "TARIF NORMAL",
+      "freePlacement": "(Placement libre*)",
+      "soldOut": "ÉPUISÉ",
+      "soldOutCategory": "Catégorie épuisée",
+      "add": "Ajouter",
+      "chooseCategory": "Choisir la catégorie {name}",
+      "removeTicket": "Retirer une entrée {name}",
+      "addTicket": "Ajouter une entrée {name}",
+      "deleteTicket": "Supprimer {name}",
+      "detail": "Détail",
+      "noTicketSelected": "Aucun billet sélectionné.",
+      "category": "Catégorie",
+      "ticket": "Billet",
+      "tickets": "Billets",
+      "close": "Fermer",
+      "validate": "Valider",
+      "reserve": "Réserver"
+    },
+    "cart": {
+      "title": "Votre réservation",
+      "titleMulti": "Votre réservation (plusieurs événements)",
+      "emptyTitle": "Panier vide",
+      "emptyText": "Votre panier est vide.",
+      "timeLeft": "Temps restant pour finaliser votre commande :",
+      "holdNotice": "Vos billets sont temporairement bloqués dans votre panier",
+      "holdNoticeMultiple": "Vos billets de plusieurs événements sont temporairement bloqués dans votre panier",
+      "confirmClear": "Annuler et vider le panier ?",
+      "empty": "Aucun panier en cours.",
+      "backToPlan": "retour au plan",
+      "ticketReserved": "billet réservé",
+      "ticketsReserved": "billets réservés",
+      "expiredTitle": "Votre réservation a expiré",
+      "expiredAction": "Revenez au plan pour renouveler le blocage.",
+      "aria": {
+        "back": "Retour",
+        "cancel": "Annuler et vider le panier",
+        "otherOrder": "Autre commande",
+        "checkout": "Continuer vers le paiement"
+      },
+      "returnHome": "Retourner à l’accueil",
+      "subtotal": "Sous-total",
+      "qtyLabel": "{count, plural, one {# PLACE} other {# PLACES}}",
+      "sessionSubtotal": "Sous-total séance",
+      "cancel": "Annuler",
+      "otherOrder": "Autre commande",
+      "checkout": "Continuer vers le paiement",
+      "insurance": {
+        "heading": "Assurez votre billet en cas d’imprévu",
+        "checkboxAria": "Ajouter l’assurance annulation billetterie",
+        "groupAria": "Assurance annulation billetterie",
+        "totalLabel": "TOTAL",
+        "docLabel": "Document d'Information sur le produit d'Assurance",
+        "and": "et",
+        "termsLabel": "Conditions Générales",
+        "declarationLabel": "Déclaration de Confidentialité",
+        "part1": "Remboursement de votre billet jusqu'à 100 % (max. 1 000 € par commande) si vous ne pouvez pas assister à cet événement pour un motif couvert, notamment : maladie, retard ou accident de transport.",
+        "postscript": "Si l'organisateur annule l'événement, il gérera le remboursement. Certaines exclusions s'appliquent.",
+        "assureText": "Ajouter l'assurance annulation billetterie proposée par Allianz Assistance",
+        "addInsurance": "Ajouter l'assurance annulation billetterie proposée par Allianz Assistance",
+        "productName": "Assurance annulation",
+        "selectingText": "En sélectionnant cette option :",
+        "confirmRead": "Je confirme avoir lu le",
+        "comma": ",",
+        "generalConditions": "Conditions Générales",
+        "privacyDeclaration": "Déclaration de Confidentialité",
+        "digitalFormat": " au format numérique.",
+        "verifiedNeeds": "Cette assurance correspond à mes besoins et je comprends les modalités de garantie."
+      },
+      "expired": {
+        "title": "Temps restant écoulé",
+        "body1": "Votre temps pour finaliser la commande a expiré.",
+        "body2": "Veuillez procéder à une nouvelle réservation pour finaliser votre commande.",
+        "returnHome": "Retourner à l’accueil"
+      },
+      "totalAmountLabel": "Montant total de la réservation : {amount}",
+      "totalAmount": "Montant total",
+      "about": {
+        "faq": "Aide / FAQ / Contact",
+        "alertes": "Vos alertes et newsletters"
+      }
+    },
+    "releaseOnExpire": "Libération à l’expiration du timer",
+    "total": "Total",
+    "back": "Retour",
+    "eTicket": "eTicket ✓",
+    "collector": "Billet collector",
+    "billing": {
+      "pageTitle": "Espace commande",
+      "invalidLink": "Lien invalide ou incomplet. Renseigne ton email et n° de commande pour recevoir le lien sécurisé.",
+      "orderTitle": "Commande {orderId}",
+      "subtitleWithName": "Bonjour {name}, suivi et billets ci-dessous.",
+      "subtitleNoName": "Suivi et billets ci-dessous.",
+      "pendingTitle": "E-tickets envoyés automatiquement J-2",
+      "pendingText": "Vos e-tickets seront expédiés à {email} deux jours avant l’évènement.",
+      "insuranceActive": "Assurance annulation activée",
+      "availableTitle": "E-tickets disponibles",
+      "availableText": "Téléchargez vos billets ci-dessous.",
+      "orderDetail": "Détail de la commande",
+      "quantity": "Quantité: {qty}",
+      "amountLabel": "Montant total payé",
+      "myTickets": "Mes billets",
+      "download": "Télécharger",
+      "noPdf": "Pas encore de PDF. Revenez J-2 : ils apparaîtront ici automatiquement.",
+      "needHelpFaq": "Besoin d’aide ? Voir la FAQ"
+    },
+    "faq": {
+      "pageTitle": "Aide / FAQ / Contact",
+      "pageDescription": "Parcours les catégories ci-dessous. Clique pour ouvrir et lire sans quitter la page.",
+      "conditions": {
+        "title": "Événements soumis à des conditions particulières de vente",
+        "q1": "Qu’est-ce que cela signifie ?",
+        "a1": "Certains événements imposent des règles spécifiques (limites d’achats, modalités d’accès, contrôles d’identité, etc.). Vérifie toujours les conditions affichées avant de finaliser.",
+        "q2": "Puis-je revendre ces billets ?",
+        "a2": "La revente peut être restreinte ou interdite selon l’organisateur. Reporte-toi aux conditions de l’événement concerné."
+      },
+      "wallet": {
+        "title": "Fan Wallet : votre smartphone devient votre billet",
+        "q1": "Comment ça marche ?",
+        "a1": "Ton billet est dématérialisé et accessible sur mobile. Présente le QR/Code en entrée, même hors connexion si l’app l’a enregistré.",
+        "q2": "Puis-je transférer mon billet ?",
+        "a2": "Oui si l’événement l’autorise. Le transfert s’effectue depuis ton espace billets mobile."
+      },
+      "resale": {
+        "title": "Revente officielle entre fans (AccessConcerts)",
+        "q1": "C’est quoi la revente officielle ?",
+        "a1": "C’est un service sécurisé opéré par AccesConcert : les billets sont vérifiés, le QR code est réémis à l’acheteur et l’ancien est invalidé. Aucune rencontre physique, aucun risque de faux billet.",
+        "q2": "Mettre un billet en revente",
+        "a2": "Depuis ta commande, sélectionne le billet puis « Mettre en revente ». Le prix est encadré par l’organisateur pour protéger acheteurs et vendeurs.",
+        "q3": "Acheter un billet revendu, c’est sûr ?",
+        "a3": "Oui. Le billet revendu est automatiquement re-généré à ton nom et livré dans ton compte. Le vendeur est remboursé uniquement après validation de la vente.",
+        "q4": "Annuler une revente",
+        "a4": "Tant que le billet n’est pas racheté, tu peux annuler la mise en revente depuis ta commande. Une fois vendu, l’opération est définitive.",
+        "q5": "Besoin d’aide ou événement non éligible",
+        "a5": "Tous les organisateurs n’ouvrent pas la revente. Contacte-nous : {email}"
+      },
+      "store": {
+        "title": "Comment retirer mes billets en magasin ?",
+        "q1": "Pièces à fournir",
+        "a1": "Munis-toi de la confirmation de commande et d’une pièce d’identité. Le retrait s’effectue au comptoir partenaire indiqué."
+      },
+      "cancel": {
+        "title": "Que faire quand mon événement est annulé ou reporté ?",
+        "q1": "Annulation",
+        "a1": "En cas d’annulation, les modalités de remboursement sont communiquées par e-mail et dans ton espace commande.",
+        "q2": "Report",
+        "a2": "Tes billets restent valables aux nouvelles dates sauf mention contraire. Tu recevras les instructions si un échange est requis."
+      },
+      "account": {
+        "title": "Comment administrer mon compte client ?",
+        "q1": "Accéder à mes commandes",
+        "a1": "Rends-toi dans « Voir mes commandes ». Tu peux télécharger tes e-tickets, gérer transferts et reventes.",
+        "q2": "Modifier mes infos",
+        "a2": "Depuis le profil, mets à jour e-mail, téléphone et préférences de communication."
+      },
+      "reserve": {
+        "title": "Comment réserver des billets ?",
+        "q1": "Étapes de réservation",
+        "a1": "Choisis l’événement, sélectionne la quantité et la catégorie, puis valide le paiement sécurisé."
+      },
+      "track": {
+        "title": "Comment suivre mes commandes ?",
+        "q1": "Suivi en temps réel",
+        "a1": "Consulte l’état de chaque billet (actif, transféré, en revente) et télécharge tes e-tickets depuis l’historique."
+      },
+      "plan": {
+        "title": "Comment choisir mes places sur le plan de salle ?",
+        "q1": "Plan interactif",
+        "a1": "Utilise le plan 2D/3D pour zoomer par zone, comparer les catégories et voir la vue approximative depuis le siège."
+      },
+      "eticket": {
+        "title": "E-Ticket / M-Ticket : comment ça marche ?",
+        "q1": "E-ticket PDF",
+        "a1": "Télécharge ton PDF et présente le code à l’entrée (imprimé ou sur écran).",
+        "q2": "M-ticket",
+        "a2": "Billet mobile intégré à l’app/portefeuille, scanné directement depuis ton smartphone."
+      },
+      "insurance": {
+        "title": "L’assurance annulation : comment ça marche ?",
+        "q1": "Principe",
+        "a1": "Option payante proposée au panier. Elle couvre certains imprévus détaillés dans les conditions de l’assureur."
+      },
+      "presale": {
+        "title": "Les préventes : à quoi ça sert ?",
+        "q1": "Accès anticipé",
+        "a1": "Accès prioritaire à la billetterie pendant une fenêtre limitée, souvent via un code d’accès."
+      },
+      "platinum": {
+        "title": "Qu’est-ce que le programme Platinum ?",
+        "q1": "Principe",
+        "a1": "Places premium mises en vente dynamiquement par l’organisateur, au prix reflétant la demande."
+      },
+      "giftcard": {
+        "title": "Les cartes cadeaux acces-concert",
+        "q1": "Utilisation",
+        "a1": "Applique le code cadeau au paiement. Valable sur une sélection d’événements selon les conditions en vigueur."
+      },
+      "collector": {
+        "title": "Billetcollector™ : le billet souvenir pour tous les fans",
+        "q1": "Qu’est-ce que c’est ?",
+        "a1": "Un billet physique collector envoyé après l’achat (selon éligibilité), en complément du titre d’accès."
+      },
+      "contact": {
+        "title": "Nous contacter",
+        "q1": "Besoin d’aide ?",
+        "a1": "Consulte les rubriques ci-dessus. Pour tout sujet revente officielle, utilise le formulaire ci-dessous ou écris-nous à {email}."
+      }
+    },
+    "validation": {
+      "required": "Requis",
+      "invalidEmail": "Email invalide"
+    },
+    "form": {
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "phone": "Téléphone",
+      "zip": "Code postal",
+      "city": "Ville",
+      "title": "Vos informations",
+      "madam": "Madame",
+      "mister": "Monsieur",
+      "country": "Pays",
+      "marketingOptIn": "Oui, je souhaite être informé(e) des préventes et actualités.",
+      "personalizationOptIn": "J’autorise la personnalisation de mon expérience."
+    },
+    "checkout": {
+      "redirecting": "Redirection…",
+      "payNow": "Payer maintenant",
+      "initializingCredit": "Initialisation de votre commande créditée…",
+      "paymentFailed": "Le paiement n’a pas pu démarrer. Merci de réessayer.",
+      "creditNotCover": "Votre crédit ne couvre pas le total. Il manque {needed} €.",
+      "creditExceeded": "Le total ({total}) dépasse votre crédit disponible ({credit}). Merci de réduire votre panier ou de choisir des billets moins chers.",
+      "expired": "Votre réservation a expiré. Revenez au plan pour renouveler le blocage.",
+      "label": "Confirmation & Paiement",
+      "return": {
+        "incompleteTitle": "Paiement non finalisé",
+        "cannotRetrieve": "Impossible de récupérer la session Stripe.",
+        "backToPayment": "Revenir au paiement",
+        "statusLabel": "Statut :"
+      },
+      "backToCart": "Retour panier",
+      "securePaymentVia": "Paiement sécurisé via {provider}",
+      "totalShort": "Montant total",
+      "descriptionFallback": "Panier TicketsMaster"
+    },
+    "revente": {
+      "title": "Contacter le service revente",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Email",
+      "placeholderEmail": "adresse@email.com",
+      "cancel": "Annuler",
+      "send": "Envoyer",
+      "sending": "Envoi…",
+      "sentTitle": "Message envoyé",
+      "sentThanks": "Merci {name} ! Notre équipe revient vers toi très vite.",
+      "ctaTitle": "Une question sur la revente officielle ?",
+      "ctaText": "Notre équipe AccesConcert vous accompagne.",
+      "ctaButton": "📩 Contacter le service revente",
+      "leadText": "Laisse-nous tes coordonnées, on te répond rapidement.",
+      "orWriteUs": "Ou écris-nous directement :"
+    },
+    "footer": {
+      "officialBadge": "Espace revente officiel",
+      "qualityTitle": "Engagement qualité",
+      "quality": {
+        "official": "Billetterie officielle",
+        "item1": "Billets garantis à l’entrée",
+        "item2": "Paiement sécurisé",
+        "item2Sub": "(Secure Internet Payment Services)",
+        "item3": "Support client prioritaire",
+        "item3Sub": "Avis vérifiés",
+        "note": "Billetterie 100% Officielle • Paiement sécurisé • Avis vérifiés"
+      },
+      "aboutTitle": "AccesConcert et vous",
+      "about": {
+        "alertes": "Vos alertes et newsletters",
+        "faq": "Aide / FAQ / Contact"
+      },
+      "serviceTitle": "Service AccesConcert Revente",
+      "service": {
+        "assurance": "Assurance annulation"
+      },
+      "features": {
+        "help": {
+          "title": "Aide / FAQ / Contact",
+          "desc": "Des réponses immédiates en ligne"
+        },
+        "store": {
+          "title": "Retrait en magasin",
+          "desc": "+1600 points de vente en France"
+        },
+        "plan": {
+          "title": "Choix sur plan 3D",
+          "desc": "Réservez la place qui vous convient"
+        },
+        "insurance": {
+          "title": "Assurance annulation",
+          "desc": "Réservez en toute sérénité"
+        }
+      },
+      "legal": {
+        "terms": "Conditions générales de vente",
+        "resaleTerms": "Conditions d’utilisation de la revente",
+        "privacy": "Politique de confidentialité",
+        "cookies": "Cookies",
+        "manageCookies": "Gérer mes cookies",
+        "imprint": "Mentions légales",
+        "faq": "Aide / FAQ",
+        "contact": "Contact",
+        "accessibility": "Accessibilité"
+      },
+      "copyright": "© {year} {brand}. Tous droits réservés."
+    },
+    "categories": {
+      "concert": "Concert",
+      "festival": "Festival",
+      "show": "Spectacle",
+      "theatre": "Théâtre",
+      "sport": "Sport",
+      "family": "Famille"
+    },
+    "nba": {
+      "available": "Disponible",
+      "soon": "Bientôt disponibles"
+    },
+    "queue": {
+      "title": {
+        "line1": "Vous êtes maintenant dans",
+        "line2": "la file d’attente."
+      },
+      "subtitle": "Lorsque ce sera votre tour, vous pourrez accéder au site de réservation.",
+      "peopleBefore": "Visiteurs devant vous dans la file :",
+      "estimatedTime": "Votre temps d’attente est estimé à :",
+      "lastRefresh": "Dernière réactualisation",
+      "idLabel": "ID de file d’attente",
+      "lessThanMinute": "Moins d’une minute",
+      "minutes": "~ {count} minutes",
+      "minute": "~ 1 minute"
+    },
+    "infoBox": {
+      "fr": {
+        "title": "Information importante",
+        "heading": "OBTENTION DES BILLETS",
+        "item1": "Les billets pour cet évènement seront disponibles par internet uniquement et seront limités à 8 billets par acheteur.",
+        "item2": "Les billets ne seront disponibles qu’au format e-tickets / m-tickets (aucun envoi postal, ni retrait magasin).",
+        "item3": "Les billets e-tickets / m-tickets définitifs pourront être téléchargés depuis votre compte client quelques jours avant le concert.",
+        "item4": "Vous recevrez un mail d’information dès que votre commande pourra être téléchargée.",
+        "item5": "Les contremarques émises à l’issue de votre commande ne permettent pas l’entrée à l’événement.",
+        "item6": "Vous devrez impérativement télécharger les e-tickets / m-tickets définitifs quelques jours avant l’événement."
+      },
+      "en": {
+        "title": "Important information",
+        "heading": "GETTING TICKETS",
+        "item1": "Tickets for this event will be available online only and will be limited to 8 tickets per buyer.",
+        "item2": "Tickets will only be available in an e-tickets / m-tickets format (no postage or store pick-up).",
+        "item3": "Final e-tickets / m-tickets can be downloaded from your customer account a few days before the concert.",
+        "item4": "You will receive an information email as soon as your order can be downloaded.",
+        "item5": "The countermarks issued at the end of your order do not allow entry to the event.",
+        "item6": "You must download the final e-tickets / m-tickets a few days before the event."
+      }
+    },
+    "festivalsPage": {
+      "title": "Festivals",
+      "backToList": "Retour aux festivals",
+      "notFound": "Festival introuvable",
+      "noFestivals": "Aucun festival disponible.",
+      "artists": "Artistes du festival",
+      "lineup": "Line-up du festival",
+      "noArtists": "Aucun artiste listé.",
+      "noTickets": "Aucun billet disponible",
+      "loading": "Chargement..."
+    },
+    "general": {
+      "loading": "Chargement...",
+      "notFound": "Festival introuvable",
+      "back": "Retour",
+      "from": "À partir de",
+      "lineup": "Line-up du festival",
+      "total": "Total",
+      "tickets": "billet(s)",
+      "clear": "Vider la sélection",
+      "reserve": "Réserver"
+    },
+    "festivalsPage": {
+      "title": "Festivals",
+      "noFestivals": "Aucun festival disponible.",
+      "preSale": "Bientôt en vente",
+      "ticketFrom": "à partir de",
+      "viewTickets": "Voir les billets",
+      "artists": "Artistes du festival",
+      "noArtists": "Aucun artiste listé."
+    },
+    "flags": {
+      "eTicket": "eTicket",
+      "collector": "Collector",
+      "seatmap": "Placement libre",
+      "resale": "Revente"
+    }
+  },
+  "assuranceAnnulation": {
+    "title": "Assurance annulation billetterie",
+    "subtitle": "Protégez vos billets en cas d'imprévu",
+    "description": "Ajoutez une couverture optionnelle : remboursement possible selon les conditions de l'assureur si vous ne pouvez pas assister à l'événement.",
+    "consultTerms": "Consulter les conditions générales",
+    "termsLink": "Conditions générales",
+    "consultDocument": "Consulter le document d'informations",
+    "documentLink": "Document d'informations sur le produit",
+    "logoAlt": "Allianz Assistance"
+  },
+  "error": {
+    "title": "Oups, un problème est survenu",
+    "description": "Une erreur s’est produite. Réessayez dans quelques instants.",
+    "home": "Retour à l’accueil",
+    "retry": "Réessayer"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "La page que vous recherchez n’existe pas ou a été déplacée."
+  }
+}

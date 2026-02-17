@@ -1,0 +1,31 @@
+// lib/nbaTeams.ts
+// Curated list of NBA teams to fetch from TheSportsDB
+
+export const NBA_TEAMS_DEFAULT: string[] = [
+  "Los Angeles Lakers",
+  "Golden State Warriors",
+  "Boston Celtics",
+  "Miami Heat",
+  "Dallas Mavericks",
+  "New York Knicks",
+  "Philadelphia 76ers",
+  "Chicago Bulls",
+  "Phoenix Suns",
+  "Milwaukee Bucks",
+  "Brooklyn Nets",
+  "Denver Nuggets",
+  "Los Angeles Clippers",
+  "Atlanta Hawks",
+  "Toronto Raptors",
+  "Orlando Magic",
+  "Utah Jazz",
+  "Sacramento Kings",
+  "Oklahoma City Thunder",
+  "New Orleans Pelicans",
+  "Minnesota Timberwolves",
+  "Houston Rockets",
+  "San Antonio Spurs",
+  "Portland Trail Blazers",
+  "Memphis Grizzlies",
+  "Dallas Mavericks",
+];

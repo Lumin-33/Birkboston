@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <pattern id="carbon-fiber-light" patternUnits="userSpaceOnUse" width="12" height="12" patternTransform="rotate(45)">
+      <rect x="0" y="0" width="7" height="12" fill="#f5f5f5"/>
+      <rect x="7" y="0" width="5" height="12" fill="#e5e5e5"/>
+    </pattern>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1" stdDeviation="0.5" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="120" height="120" fill="url(#carbon-fiber-light)" filter="url(#softShadow)"/>
+</svg>

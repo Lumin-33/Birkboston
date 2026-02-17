@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "typeRoots": ["./types", "./node_modules/@types"],
+    "lib": ["ES2022", "DOM"],
+    "noEmit": false,
+    "outDir": "dist",
+    "module": "CommonJS",
+    "target": "ES2020",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true
+  },
+  "include": [
+    "scripts/**/*.ts",
+    "lib/supabase/service-client.ts",
+    "lib/scrapeProductDetails.ts"
+  ],
+  "exclude": ["node_modules", ".next"]
+}
